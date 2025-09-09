@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<base href="https://suap.ifmg.edu.br/accounts/login/?next=/" />
+	<title>- SUAP: Sistema Unificado de Administra&ccedil;&atilde;o P&uacute;blica</title>
+	<meta charset="utf-8"/><meta name="keywords" content="suap, administração, pública, mec, ifrn"/><meta content="SUAP: Sistema Unificado de Administração Pública" name="description"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+	<link href="/static/comum/img/favicon.png" rel="shortcut icon" />
+	<link href="/static/css/main_default.css" media="all" rel="stylesheet" type="text/css" />
+	<link href="/static/css/anonima.css" media="all" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/static/js/jquery.min.js" charset="utf-8"></script><script type="text/javascript" src="/static/js/login.js" charset="utf-8"></script><script src="/static/comum/js/jquery.min.js"></script><script src="/static/comum/js/jquery.ui.custom.min.js"></script><script type="text/javascript" src="/static/js/jquery.ui.datepicker-pt-BR.js" charset="utf-8"></script><script type="text/javascript" src="/static/js/main.js" charset="utf-8"></script><script type="text/javascript" src="/static/js/nouislider.min.js" charset="utf-8"></script><script>
+jQuery(document).ready(function() {
+    initAll();
+    initMenu();
+
+    /* Menu principal: Para dispositivos moveis */
+    if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+        jQuery("body").addClass("hideSidebar");
+    }
+});
+</script><meta name="test_suap_login" content="1"/>
+</head>
+<body class="anonima login">
+<div class="holder"><a class="toggleSidebar" href="#"><span class="sr-only">Mostrar/Esconder barra lateral</span></a>
+<aside class="nav">
+<header>
+<h1><a href="/" title="SUAP: Sistema Unificado de Administração Pública">SUAP</a></h1>
+<img alt="Logo de Instituto Federal Minas Gerais" src="/media/configuracao/ifmg-simples-branca.png" /></header>
+
+<nav>
+<ul class="_main_menu">
+	<li><span>Acessos</span>
+
+	<ul>
+		<li><a href="/edu/acesso_responsavel/" title="Acesso do Responsável"><span>Acesso do Respons&aacute;vel</span></a></li>
+		<li><a href="/accounts/login/" title="Login"><span>Login</span></a></li>
+		<li><a href="/comum/solicitar_trocar_senha/" title="Alterar Senha"><span>Alterar Senha</span></a></li>
+	</ul>
+	</li>
+	<li><span>Autentica&ccedil;&atilde;o de Documentos</span>
+	<ul>
+		<li><a href="/comum/autenticar_documento/" title="Documentos Gerais"><span>Documentos Gerais</span></a></li>
+		<li><a href="/comum/validar_assinatura/" title="Assinaturas Digitais"><span>Assinaturas Digitais</span></a></li>
+		<li><a href="/edu/autenticar_certificado_minicurso/" title="Certificados de Minicursos"><span>Certificados de Minicursos</span></a></li>
+	</ul>
+	</li>
+	<li><span>Avalia&ccedil;&otilde;es</span>
+	<ul>
+		<li><a href="/estagios/avaliar_pratica_profissional_supervisor/" title="Avaliação de Estágio"><span>Avalia&ccedil;&atilde;o de Est&aacute;gio</span></a></li>
+		<li><a href="/avaliacao_integrada/avaliacao_externa/" title="Avaliação Integrada"><span>Avalia&ccedil;&atilde;o Integrada</span></a></li>
+	</ul>
+	</li>
+	<li><span>Consultas</span>
+	<ul>
+		<li><a href="/edu/registroemissaodiploma_public/" title="Registro de Diplomas"><span>Registro de Diplomas</span></a></li>
+		<li><a href="/protocolo/consulta_publica" title="Processos Físicos"><span>Processos F&iacute;sicos</span></a></li>
+		<li><a href="/comum/validar_diploma_digital/" title="Validar Diploma Digital"><span>Validar Diploma Digital</span></a></li>
+		<li><a href="/comum/validar_historico_final/" title="Validar Histórico Escolar Final"><span>Validar Hist&oacute;rico Escolar Final</span></a></li>
+		<li><a href="/comum/validar_historico_parcial/" title="Validar Histórico Escolar Parcial"><span>Validar Hist&oacute;rico Escolar Parcial</span></a></li>
+		<li><a href="/contratos/listar_contratos/" title="Contratos"><span>Contratos</span></a></li>
+		<li><a href="/processo_eletronico/consulta_publica/" title="Processos Eletrônicos"><span>Processos Eletr&ocirc;nicos</span></a></li>
+		<li><a href="/plan_estrategico/pdi/0/farol_consolidado/" title="Farol de Desempenho"><span>Farol de Desempenho</span></a></li>
+		<li><a href="/atividade_docente/consulta_publica_pit_rit/" title="Plano/Relatório de Trabalho Docente"><span>Plano/Relat&oacute;rio de Trabalho Docente</span></a></li>
+		<li><a href="/atividade_docente/horario_atendimento_docente/" title="Horários de Atendimento Docente"><span>Hor&aacute;rios de Atendimento Docente</span></a></li>
+	</ul>
+	</li>
+	<li><span>Editora</span>
+	<ul>
+		<li><a href="/pesquisa/autocadastro_parecerista/" title="Seja um Parecerista"><span>Seja um Parecerista</span></a></li>
+	</ul>
+	</li>
+	<li><span>Eventos</span>
+	<ul>
+		<li><a href="/eventos/inscricao_publica/" title="Realizar Inscrição em Evento"><span>Realizar Inscri&ccedil;&atilde;o em Evento</span></a></li>
+	</ul>
+	</li>
+	<li><span>Relat&oacute;rios</span>
+	<ul>
+		<li><a href="/encceja/quantitativo/" title="Certificação ENCCEJA / ENEM"><span>Certifica&ccedil;&atilde;o ENCCEJA / ENEM</span></a></li>
+	</ul>
+	</li>
+	<li><span>Servidores</span>
+	<ul>
+		<li><a href="/ponto/registrar/" title="Registrar Frequência"><span>Registrar Frequ&ecirc;ncia</span></a></li>
+	</ul>
+	</li>
+	<li><span>Solicita&ccedil;&otilde;es</span>
+	<ul>
+		<li><a href="/encceja_ifsp/solicitar_certificado_inep/" title="Certificação ENCCEJA"><span>Certifica&ccedil;&atilde;o ENCCEJA</span></a></li>
+		<li><a href="/demandas_externas/periodos_demanda/" title="Demandas da Comunidade"><span>Demandas da Comunidade</span></a></li>
+	</ul>
+	</li>
+</ul>
+</nav>
+</aside>
+
+<main id="content">
+<div id="login">
+<h2>SUAP: Sistema Unificado de Administra&ccedil;&atilde;o P&uacute;blica</h2>
+
+<h3>Login</h3>
+
+<form action="" autocomplete="off" method="post"><input name="__original_url" type="hidden" value="https://suap.ifmg.edu.br/accounts/login/?next=/" /><input name="csrfmiddlewaretoken" type="hidden" value="qJ29JRU5vdKuTeG5Uyae1Ymuq3734NrxugtS7bdxsiuIjthxJt4onKzmpRFvTuRU" />
+<div class="form-row"><label class="required" for="id_username">Usu&aacute;rio:</label><input autocapitalize="none" autocomplete="off" autofocus="" id="id_username" maxlength="150" name="username" required="" type="text" /></div>
+
+<div class="form-row"><label class="required" for="id_password">Senha:</label>
+
+<div class="password-container"><input autocomplete="off" class="password-input" id="id_password" name="password" required="" type="password" /><button class="input-group-addon" id="view-password" role="button" title="Exibir a senha" type="button"><span class="sr-only">Exibir a senha</span></button></div>
+<script>
+    toggle_password_view('password');
+</script><input name="this_is_the_login_form" type="hidden" value="1" /><input name="next" type="hidden" value="/" /></div>
+
+<div class="form-row" id="captcha-row"><label class="required" for="id_recaptcha">Captcha:</label><script src="https://www.google.com/recaptcha/api.js"></script><script type="text/javascript">
+    // Submit function to be called, after reCAPTCHA was successful.
+    var onSubmit_8fd19ec5cbc24d928a085a5652a82b58 = function(token) {
+        console.log("reCAPTCHA validated for 'data-widget-uuid=\"8fd19ec5cbc24d928a085a5652a82b58\"'")
+    };
+</script>
+
+<div class="g-recaptcha" data-callback="onSubmit_8fd19ec5cbc24d928a085a5652a82b58" data-sitekey="6Lc_4rUiAAAAAAuN5BJSFZibViZO2mRtpYgcMkHN" data-size="normal" data-widget-uuid="8fd19ec5cbc24d928a085a5652a82b58" id="id_recaptcha">&nbsp;</div>
+</div>
+
+<div class="submit-row"><input class="btn success" type="submit" value="Acessar" /></div>
+
+<div class="form-row"><a href="/comum/solicitar_trocar_senha/">Esqueceu ou deseja alterar sua senha?</a><a href="/comum/recuperar_usuario/">Esqueceu seu usu&aacute;rio?</a></div>
+</form>
+</div>
+</main>
+
+<footer class="login-footer flex-container">
+<div class="flex-item">2021 SUAP</div>
+
+<div class="flex-item">Desenvolvimento por IFRN</div>
+
+<div class="flex-item">suap-prod</div>
+
+<div class="flex-item">Licenciado para IFMG</div>
+</footer>
+</div>
+<script type="text/javascript" src="/static/js/fancybox.js" charset="utf-8"></script></body>
+</html>
